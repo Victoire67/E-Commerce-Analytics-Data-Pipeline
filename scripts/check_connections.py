@@ -10,6 +10,8 @@ from pymongo import MongoClient
 from ecommerce_pipeline.config import load_settings
 
 
+import utils.transport
+import utils.session
 def main() -> None:
     settings = load_settings()
 
