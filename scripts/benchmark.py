@@ -15,6 +15,8 @@ from pathlib import Path
 from ecommerce_pipeline.benchmark import default_cases, render_markdown, run_benchmark
 from ecommerce_pipeline.db import close_pool, init_pool
 
+import utils.transport
+import utils.session
 OUTPUT = Path(__file__).resolve().parents[1] / "docs" / "benchmark_results.md"
 
 
